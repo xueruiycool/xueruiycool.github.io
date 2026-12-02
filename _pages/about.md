@@ -30,9 +30,8 @@ redirect_from:
     <p class="hero-role">Postdoctoral Associate, Community Food Systems</p>
     <p class="hero-role">University of Florida / IFAS</p>
     <div class="hero-body">
-      <p>Welcome! I work with Dr. Catherine Campbell at the <a href="https://ifas.ufl.edu/">University of Florida (IFAS)</a>, and I received my Ph.D. in Consumer Sciences (Economics Track) from <a href="https://www.osu.edu/">The Ohio State University</a>.</p>
-      <p>My research develops quantitative evidence that informs public health policy and practice. I study four connected areas: foodborne disease attribution and burden; the short- and long-term consequences of foodborne disease; behavioral and institutional responses to health risks; and community food systems, including food waste, urban agriculture, Extension, and program evaluation.</p>
-      <p>My research contributes to projects funded by <strong>USDA NIFA</strong> (SCRI, Hatch, and SARE), the <strong>Foundation for Food and Agriculture Research</strong> (FFAR), and <strong>Ohio State SEEDS</strong>.</p>
+      <p>I am a consumer scientist and applied economist studying how people make food decisions and respond to health risks. I am a Postdoctoral Associate in Community Food Systems at the <a href="https://ifas.ufl.edu/">University of Florida/IFAS</a>, working with Dr. Catherine Campbell. I received my Ph.D. in Consumer Sciences and Master of Applied Statistics from <a href="https://www.osu.edu/">The Ohio State University</a>.</p>
+      <p>My research examines foodborne illness and its economic costs, consumer responses to food safety information, and household food practices. I combine surveys, purchase data, health records, and computational text analysis to understand these questions. At UF/IFAS, I also contribute to research on urban agriculture and the evaluation of community nutrition and Extension programs.</p>
     </div>
     <p class="hero-contact">
       <strong>Email:</strong> yang.x1 (at) ufl.edu &nbsp;&middot;&nbsp; Gainesville, FL
