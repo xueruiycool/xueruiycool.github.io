@@ -7,7 +7,7 @@ author_profile: false
 
 ## Teaching Approach
 
-My teaching begins with a simple premise: students already know something. While tutoring a graduate Program Evaluation course, a student asked whether a frequency table was the same as a contingency table. The barrier was not statistics. Different disciplines were using different terms for related ideas. That experience taught me to make disciplinary translation part of teaching rather than assume that unfamiliar terminology reflects a lack of knowledge.
+My teaching begins with what students already know. While tutoring graduate students in Quantitative Methods and Evaluation, I learned to connect statistical terminology with familiar ideas and examples. I make those connections explicit so that students from different disciplines can build on their existing knowledge.
 
 In quantitative courses, students often encounter methods before understanding the problems those methods address. I reverse that order. Students first examine why sampling is necessary, where uncertainty enters a conclusion, what causal inference requires, and which assumptions support an analysis. Methods then become solutions to defined problems rather than formulas to memorize.
 
@@ -15,13 +15,13 @@ In quantitative courses, students often encounter methods before understanding t
 
 ### Growing Urban Agriculture Resilience and Development (GUARD)
 
-I developed 13 ADA-compliant Canvas modules with embedded quizzes, instructor transcripts, and train-the-trainer materials for Florida Cooperative Extension educators across all 67 counties. The project reinforced that accessible materials benefit all participants, not only those requesting accommodations.
+As part of a four-person instructional team at UF/IFAS, I co-developed [GUARD Urban Agriculture Education](https://ifas-community-food-systems.catalog.instructure.com/courses/guard-urban-agriculture-education), an online course on agricultural law and policy funded by USDA SARE. The course includes 13 accessible Canvas modules with transcripts, quizzes, and evaluation tools.
 
-I now lead the program evaluation design, including a paired pre-post Theory of Planned Behavior instrument, pilot coordination, and quantitative analysis. The pilot includes 10 selected farmer reviewers and approximately 40 additional farmers, with a planned expansion to approximately 100 participants across additional Florida counties.
+The pilot enrolled 22 participants. Eight completed all 13 modules and the post-course evaluation. Among participants who started the course, 14 of 17 provided post-course feedback (82%).
 
-### Healthy Harvest
+### Community Nutrition and Gardening Programs
 
-I am developing the implementation timeline and evaluation plan for county-level delivery. This work includes reviewing earlier paired pre-post data, assessing local-food and health outcome measures, and coordinating evaluation responsibilities with Extension agents, faculty collaborators, and undergraduate research support. The pilot includes approximately 40 participants in three Florida counties.
+I lead pilot data analysis for **Healthy Harvest**, working with community food systems researchers and county Extension agents on dietary outcome measures and program evaluation. I also analyzed **Plant-to-Plate** follow-up surveys on diet, food production and purchasing, and irrigation water use. This work supports the evaluation of community nutrition and gardening programs.
 
 ## Professional Development
 
@@ -33,7 +33,7 @@ Selected participant in a semester-long program on evidence-based teaching, ment
 
 **University of Michigan**
 
-- Tutor — PUBPOL 639: Quantitative Methods and Evaluation (2021)
+- Graduate Tutor — PUBPOL 639: Quantitative Methods and Evaluation (2021); led online review and homework-help sessions using small breakout groups
 - Grader — MATH 417: Matrix Algebra (2021)
 - Teaching Assistant — STRATEGY 503: Global Business and Strategy (2020)
 

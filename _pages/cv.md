@@ -21,25 +21,36 @@ redirect_from:
 .cv-more{margin-top:1.8em;font-size:0.92em;color:#6b6b6b;}
 </style>
 
-<a class="cv-download" href="/files/cv.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+<a class="cv-download" href="/files/cv.pdf" target="_blank" rel="noopener">Download CV (PDF) &middot; December 1, 2026</a>
 
 <div class="cv-section">
 <h2>Employment</h2>
-<div class="cv-entry"><div class="cv-what"><strong>Postdoctoral Associate, Community Food Systems</strong><br><span class="cv-sub">Research and Extension, University of Florida / IFAS</span></div><div class="cv-when">2025&ndash;2027</div></div>
+<div class="cv-entry"><div class="cv-what"><strong>Postdoctoral Associate, Community Food Systems</strong><br><span class="cv-sub">Research and Extension, University of Florida / IFAS</span></div><div class="cv-when">2025&ndash;Present</div></div>
 </div>
 
 <div class="cv-section">
 <h2>Education</h2>
-<div class="cv-entry"><div class="cv-what"><strong>Ph.D., Consumer Sciences (Economics Track)</strong><br><strong>Master of Applied Statistics</strong> (dual degree)<br><span class="cv-sub">The Ohio State University</span></div><div class="cv-when">2021&ndash;2025</div></div>
-<div class="cv-entry"><div class="cv-what"><strong>M.A., Applied Economics</strong><br><strong>M.S., Industrial and Operations Engineering</strong> (dual degree)<br><span class="cv-sub">University of Michigan</span></div><div class="cv-when">2019&ndash;2021</div></div>
-<div class="cv-entry"><div class="cv-what"><strong>B.A., Economics (High Distinction)</strong><br><span class="cv-sub">University of Minnesota Morris</span></div><div class="cv-when">2016&ndash;2019</div></div>
+<div class="cv-entry"><div class="cv-what"><strong>Ph.D., Consumer Sciences</strong><br><span class="cv-sub">The Ohio State University</span></div><div class="cv-when">2025</div></div>
+<div class="cv-entry"><div class="cv-what"><strong>Master of Applied Statistics</strong><br><span class="cv-sub">The Ohio State University</span></div><div class="cv-when">2024</div></div>
+<div class="cv-entry"><div class="cv-what"><strong>M.A., Applied Economics</strong><br><strong>M.S., Industrial and Operations Engineering</strong><br><span class="cv-sub">University of Michigan</span></div><div class="cv-when">2021</div></div>
+<div class="cv-entry"><div class="cv-what"><strong>B.A., Economics (High Distinction)</strong><br><span class="cv-sub">University of Minnesota Morris</span></div><div class="cv-when">2019</div></div>
 </div>
 
 <div class="cv-section">
 <h2>Current Work</h2>
 <div class="cv-entry"><div class="cv-what"><strong>Food Safety Economics and Risk Communication</strong><br><span class="cv-sub">Disease attribution, healthcare costs, and consumer and market responses</span></div><div class="cv-when">2021&ndash;Present</div></div>
-<div class="cv-entry"><div class="cv-what"><strong>Household Food Waste and Consumer Behavior</strong><br><span class="cv-sub">Behavioral segments, daily patterns, and shopping interventions</span></div><div class="cv-when">2025&ndash;Present</div></div>
-<div class="cv-entry"><div class="cv-what"><strong>Extension and Program Evaluation</strong><br><span class="cv-sub">GUARD and Healthy Harvest, University of Florida / IFAS</span></div><div class="cv-when">2026&ndash;Present</div></div>
+<div class="cv-entry"><div class="cv-what"><strong>Household Food Waste and Consumer Behavior</strong><br><span class="cv-sub">Consumer segmentation, survey and diary analysis, and food-waste measurement</span></div><div class="cv-when">2025&ndash;Present</div></div>
+<div class="cv-entry"><div class="cv-what"><strong>Urban Agriculture Policy Analytics</strong><br><span class="cv-sub">AI-based ordinance text analysis, cluster validation, and topic interpretation</span></div><div class="cv-when">2026&ndash;Present</div></div>
+<div class="cv-entry"><div class="cv-what"><strong>Extension and Community Program Evaluation</strong><br><span class="cv-sub">GUARD course development; Healthy Harvest pilot analysis and Plant-to-Plate follow-up</span></div><div class="cv-when">2026&ndash;Present</div></div>
+</div>
+
+<div class="cv-section">
+<h2>Methods and Tools</h2>
+<ul class="cv-list">
+<li>Applied econometrics, Bayesian models, consumer segmentation, survey analysis, and program evaluation</li>
+<li>R, SAS, Stata, NVivo, Qualtrics, and IMPLAN</li>
+<li>Consumer panels, retail scanner data, online search data, kitchen diaries, and ordinance text</li>
+</ul>
 </div>
 
 <div class="cv-section">

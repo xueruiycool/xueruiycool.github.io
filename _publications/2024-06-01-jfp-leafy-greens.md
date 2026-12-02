@@ -3,7 +3,7 @@ title: "Foodborne illnesses from leafy greens in the United States: attribution,
 collection: publications
 category: manuscripts
 permalink: /publication/2024-jfp-leafy-greens
-note: "Cited in the Government of Canada's food microbiology targeted survey report on imported romaine lettuce (2025). Web of Science Highly Cited Paper (top 1% in Agricultural Sciences, ESI)."
+note: "Estimates included in a 2025 UK Food Standards Agency review and cited in a Canadian Food Inspection Agency report. Web of Science Highly Cited Paper (top 1% in Agricultural Sciences, ESI Jan./Feb. 2025)."
 date: 2024-06-01
 venue: 'Journal of Food Protection'
 paperurl: 'https://doi.org/10.1016/j.jfp.2024.100275'
