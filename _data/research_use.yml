@@ -1,0 +1,54 @@
+# Policy documents and news stories that use or report on the papers.
+# paper: the anchor of a paper in _publications/ (for example jfp-2024).
+# how: the verb phrase shown before the paper's short name.
+policy:
+  - source: "UK Food Standards Agency"
+    year: 2025
+    title: "Disease attribution to foods for four UK pathogens"
+    url: "https://science.food.gov.uk/article/133201-disease-attribution-to-foods-for-four-uk-pathogens"
+    paper: jfp-2024
+    how: "Uses estimates from"
+  - source: "Canadian Food Inspection Agency"
+    year: 2025
+    title: "Bacterial pathogens and indicators in imported romaine lettuce, April 1, 2019, to March 31, 2024"
+    url: "https://inspection.canada.ca/en/food-safety-industry/food-chemistry-and-microbiology/testing-reports-and-journal-articles/2019-2024-imported-romaine-lettuce"
+    paper: jfp-2024
+    how: "Cites"
+
+news:
+  - source: "The Washington Post"
+    year: 2026
+    title: "Why we should stop eating lettuce, Cyclospora or not"
+    url: "https://www.washingtonpost.com/food/2026/08/24/case-against-lettuce/"
+    paper: jfp-2024
+    how: "Cites estimates from"
+  - source: "CIDRAP News"
+    year: 2026
+    title: "Cyclospora outbreaks in recent years tied to $374 million in bagged-salad sales losses"
+    url: "https://www.cidrap.umn.edu/foodborne-disease/cyclospora-outbreaks-recent-years-tied-374-million-bagged-salad-sales-losses"
+    paper: ra-2026
+    how: "Reports on"
+  - source: "News-Medical"
+    year: 2026
+    title: "Bagged salad sales plunge as Cyclospora concern grows online"
+    url: "https://www.news-medical.net/news/20261028/Bagged-salad-sales-plunge-as-Cyclospora-concern-grows-online.aspx"
+    paper: ra-2026
+    how: "Reports on"
+  - source: "Forbes"
+    year: 2025
+    title: "Healthy soil, healthy food, healthy people: farming is America's first line of defense"
+    url: "https://www.forbes.com/sites/billfrist/2025/07/08/healthy-soil-healthy-food-healthy-people-farming-is-americas-first-line-of-defense/"
+    paper: jfp-2024
+    how: "Cites the cost estimate from"
+  - source: "Food Safety News"
+    year: 2024
+    title: "Study finds leafy greens responsible for significant portion of U.S. foodborne illnesses and costs"
+    url: "https://www.foodsafetynews.com/2024/05/study-finds-leafy-greens-responsible-for-significant-portion-of-u-s-foodborne-illnesses-and-costs/"
+    paper: jfp-2024
+    how: "Reports on"
+  - source: "Food Safety Magazine"
+    year: 2024
+    title: "Researchers estimate leafy greens foodborne illness outbreaks cost U.S. $5 billion annually"
+    url: "https://www.food-safety.com/articles/9406-researchers-estimate-leafy-greens-foodborne-illness-outbreaks-cost-us-5-billion-annually"
+    paper: jfp-2024
+    how: "Reports on"

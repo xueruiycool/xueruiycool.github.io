@@ -1,0 +1,5 @@
+{%- assign n = include.list | size -%}
+{%- for a in include.list -%}
+{%- unless forloop.first -%}{%- if forloop.last -%}{%- if n > 2 -%}, and {% else %} and {% endif -%}{%- else -%}, {% endif -%}{%- endunless -%}
+{%- if a == "X. Yang" -%}<span class="me">{{ a }}</span>{%- else -%}{{ a }}{%- endif -%}
+{%- endfor -%}

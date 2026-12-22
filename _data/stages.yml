@@ -1,0 +1,14 @@
+# The four stops on the food path used to group papers on the home page.
+# Each paper (in _publications/ and _data/working_papers.yml) names one stage id.
+- id: farms
+  name: Farms
+  focus: Urban production data, local ordinances, and farmer adoption
+- id: markets
+  name: Markets
+  focus: Outbreak information and consumer demand
+- id: kitchens
+  name: Kitchens
+  focus: Household food acquisition, use, and waste
+- id: health
+  name: Health
+  focus: Foodborne illness sources and costs

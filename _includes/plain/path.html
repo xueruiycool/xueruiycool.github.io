@@ -1,0 +1,18 @@
+<div class="path-wrap" data-path>
+  <ol class="path">
+    {% for s in site.data.stages %}
+    {%- assign n1 = site.publications | where: "stage", s.id | size -%}
+    {%- assign n2 = site.data.working_papers | where: "stage", s.id | size -%}
+    {%- assign n = n1 | plus: n2 -%}
+    <li style="--stage: var(--{{ s.id }})">
+      <button type="button" class="stop" data-stage="{{ s.id }}" aria-pressed="false">
+        <span class="mark" aria-hidden="true"></span>
+        <span class="name">{{ s.name }}</span>
+        <span class="count">{{ n }} papers</span>
+        <span class="focus">{{ s.focus }}</span>
+      </button>
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="path-status"><span data-status aria-live="polite">Choose a stage to show only its papers.</span> <button type="button" class="reset" data-reset hidden>Show all papers</button></p>
+</div>

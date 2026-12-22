@@ -1,8 +1,8 @@
 ---
-layout: archive
+layout: plain
 title: "Teaching & Extension"
 permalink: /teaching/
-author_profile: false
+prose: true
 ---
 
 ## Teaching Approach
@@ -25,7 +25,7 @@ I lead pilot data analysis for **Healthy Harvest**, working with community food 
 
 ## Professional Development
 
-**Preparing Future Faculty Program, University of Florida — Fall 2026**
+**Preparing Future Faculty Program, University of Florida, Fall 2026**
 
 Selected participant in a semester-long program on evidence-based teaching, mentoring, and faculty roles across research universities and primarily undergraduate institutions.
 
@@ -33,13 +33,13 @@ Selected participant in a semester-long program on evidence-based teaching, ment
 
 **University of Michigan**
 
-- Graduate Tutor — PUBPOL 639: Quantitative Methods and Evaluation (2021); led online review and homework-help sessions using small breakout groups
-- Grader — MATH 417: Matrix Algebra (2021)
-- Teaching Assistant — STRATEGY 503: Global Business and Strategy (2020)
+- Graduate Tutor, PUBPOL 639: Quantitative Methods and Evaluation (2021). Led online review and homework-help sessions using small breakout groups.
+- Grader, MATH 417: Matrix Algebra (2021)
+- Teaching Assistant, STRATEGY 503: Global Business and Strategy (2020)
 
 **University of Minnesota Morris**
 
-- Teaching Assistant — ECON 3501: Introduction to Econometrics (2019)
-- Peer-Assisted Learning Facilitator — ECON 1111: Principles of Microeconomics (2019)
-- Teaching Assistant — ECON 3201: Intermediate Microeconomics (2018)
-- Teaching Assistant — ECON 1112: Principles of Macroeconomics (2018)
+- Teaching Assistant, ECON 3501: Introduction to Econometrics (2019)
+- Peer-Assisted Learning Facilitator, ECON 1111: Principles of Microeconomics (2019)
+- Teaching Assistant, ECON 3201: Intermediate Microeconomics (2018)
+- Teaching Assistant, ECON 1112: Principles of Macroeconomics (2018)

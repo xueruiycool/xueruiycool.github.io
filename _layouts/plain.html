@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+  {% include seo.html %}
+  <link rel="preload" href="{{ '/assets/fonts/newsreader-latin-standard-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/public-sans-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131a16" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include plain/header.html %}
+  <main id="main" class="wrap">
+    {% if page.title and page.title != "" %}
+    <h1 class="page-title">{{ page.title }}</h1>
+    {% endif %}
+    {% if page.prose %}<div class="prose">{{ content }}</div>{% else %}{{ content }}{% endif %}
+  </main>
+  {% include plain/footer.html %}
+  {% if page.scripts %}<script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>{% endif %}
+</body>
+</html>
