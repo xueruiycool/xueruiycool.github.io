@@ -1,0 +1,75 @@
+---
+permalink: /
+title: ""
+layout: plain
+scripts: true
+description: "Xuerui (ShueRay) Yang is a Postdoctoral Associate in Community Food Systems at the University of Florida/IFAS. His research follows food from farms and markets to household kitchens."
+redirect_from:
+  - /about/
+  - /about.html
+---
+{%- assign pubs = site.publications | sort: "date" | reverse -%}
+{%- assign fsa = site.data.research_use.policy | where: "source", "UK Food Standards Agency" | first -%}
+{%- assign cfia = site.data.research_use.policy | where: "source", "Canadian Food Inspection Agency" | first -%}
+{%- assign wapo = site.data.research_use.news | where: "source", "The Washington Post" | first -%}
+{%- assign forbes = site.data.research_use.news | where: "source", "Forbes" | first -%}
+{%- assign cidrap = site.data.research_use.news | where: "source", "CIDRAP News" | first -%}
+
+<section class="intro" aria-labelledby="name">
+  <div class="intro-head">
+    <h1 id="name">Xuerui (ShueRay) Yang</h1>
+    <p class="role">Postdoctoral Associate, Community Food Systems<br>University of Florida/IFAS</p>
+    <ul class="links">
+      <li>yang.x1 (at) ufl.edu</li>
+      <li><a href="{{ '/files/cv.pdf' | relative_url }}">CV (PDF)</a></li>
+      <li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>
+      <li><a href="{{ site.author.orcid }}">ORCID</a></li>
+    </ul>
+  </div>
+  <figure class="photo">
+    <img src="{{ '/images/profile.jpeg' | relative_url }}" alt="Portrait of Xuerui Yang" width="496" height="638">
+  </figure>
+  <div class="bio">
+      <p>I am a consumer scientist and applied economist studying how people make food decisions and respond to health risks. I am a Postdoctoral Associate in Community Food Systems at the <a href="https://ifas.ufl.edu/">University of Florida/IFAS</a>, working with Dr. Catherine Campbell. I received my Ph.D. in Consumer Sciences and Master of Applied Statistics from <a href="https://www.osu.edu/">The Ohio State University</a>.</p>
+      <p>My research follows food from farms and markets to household kitchens. I ask how well food systems serve households and communities, and what it costs when they fall short for health, budgets, and the environment. I estimate the economic burden of foodborne illness and study how consumers and markets respond to outbreak information. I measure how households acquire, use, and waste food. I also study how local ordinances govern urban agriculture and how public data record it, and I evaluate community nutrition and Extension programs. Across these projects, I combine surveys, purchase data, health records, crop maps, and computational text analysis.</p>
+      <p>The <a href="{{ fsa.url }}">UK Food Standards Agency</a> and the <a href="{{ cfia.url }}">Canadian Food Inspection Agency</a> draw on my work, and <a href="{{ wapo.url }}">The Washington Post</a>, <a href="{{ forbes.url }}">Forbes</a>, and <a href="{{ cidrap.url }}">CIDRAP</a> have written about it.</p>
+  </div>
+</section>
+
+<section class="section" id="research" aria-labelledby="research-title">
+  <h2 id="research-title">Research</h2>
+  <p class="lede">My papers follow the path food takes, from farms to health.</p>
+  {% include plain/path.html %}
+
+  <div class="group" data-paper-group>
+    <h3 class="group-title">Publications <span class="n" data-count>{{ pubs.size }}</span></h3>
+    {% for p in pubs %}{% include plain/paper.html p=p kind="pub" %}{% endfor %}
+  </div>
+
+  <div class="group" data-paper-group>
+    <h3 class="group-title">Working papers <span class="n" data-count>{{ site.data.working_papers.size }}</span></h3>
+    {% for p in site.data.working_papers %}{% include plain/paper.html p=p kind="wp" %}{% endfor %}
+  </div>
+</section>
+
+<section class="section" id="use" aria-labelledby="use-title">
+  <h2 id="use-title">Research in use</h2>
+  <p class="lede">Policy documents and news stories that draw on these papers.</p>
+
+  {% assign blocks = "policy,news" | split: "," %}
+  {% for b in blocks %}
+  <div class="use-block">
+    <h3 class="group-title">{% if b == "policy" %}Policy documents{% else %}News coverage{% endif %}</h3>
+    <ul class="use-list">
+      {% for u in site.data.research_use[b] %}
+      {%- assign pp = site.publications | where: "anchor", u.paper | first -%}
+      <li>
+        <p class="use-source">{{ u.source }}<span class="yr">{{ u.year }}</span></p>
+        <p class="use-title"><a href="{{ u.url }}">{{ u.title }}</a></p>
+        <p class="use-paper">{{ u.how }} <a href="#{{ u.paper }}">{{ pp.short }}</a></p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>

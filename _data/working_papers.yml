@@ -1,0 +1,47 @@
+# Working papers, listed in the order shown on the home page.
+# stage: farms, markets, kitchens, or health (see _data/stages.yml)
+- anchor: spc-measure
+  title: "Household food-waste priorities depend on the measure: a kitchen-diary study of servings, edible mass, greenhouse-gas emissions, and retail value"
+  authors: ["X. Yang", "C. G. Campbell", "N. Cohen", "G. A. Kiker", "Z. Boz"]
+  status: "Revised and resubmitted"
+  journal: "Sustainable Production and Consumption"
+  stage: kitchens
+  summary: "Households kept 14-day kitchen diaries. Food types rank differently when waste is counted in servings, edible mass, greenhouse gas emissions, or retail value."
+
+- anchor: fishmeal-adoption
+  title: "Understanding the adoption of cell-based fishmeal among aquaculture farmers: perceptions, beliefs, and barriers"
+  authors: ["R. Omidvar", "X. Yang", "C. G. Campbell", "R. Farzad"]
+  status: "Revised and resubmitted"
+  journal: "Future Foods"
+  stage: farms
+  summary: "We survey aquaculture farmers on how they see cell-based fishmeal and what stands in the way of adopting it."
+
+- anchor: cyclospora-attribution
+  title: "Foodborne source attribution of <em>Cyclospora cayetanensis</em> in the United States: a Bayesian framework for weighting simple and complex outbreak evidence"
+  authors: ["X. Yang", "C. G. Campbell"]
+  status: "Under review"
+  journal: "Risk Analysis"
+  stage: health
+  summary: "We attribute U.S. <em>Cyclospora</em> illnesses to foods with a Bayesian model that weights evidence from single-food and multi-ingredient outbreaks."
+
+- anchor: rcr-panels
+  title: "Different participants, similar reported edible-waste frequency: comparing citizen-science and national survey panels"
+  authors: ["X. Yang", "C. G. Campbell", "G. A. Kiker", "N. Cohen", "Z. Boz"]
+  status: "Submitted"
+  journal: "Resources, Conservation & Recycling"
+  stage: kitchens
+  summary: "We compare a citizen science panel with a national survey panel. The two samples differ in who takes part but report similar frequencies of edible food waste."
+
+- anchor: urban-vegetables
+  title: "Where is urban vegetable production in U.S. agricultural data?"
+  authors: ["X. Yang", "C. G. Campbell", "C. D. Court"]
+  status: "In preparation"
+  stage: farms
+  summary: "We compare how the Census of Agriculture, the USDA Cropland Data Layer, state crop maps, and aerial photographs record vegetable production in urban-core, urban-edge, and other ZIP code areas."
+
+- anchor: ua-policy
+  title: "Artificial intelligence-based urban agriculture policy analytics in Florida"
+  authors: ["H. Cao", "C. G. Campbell", "X. Yang", "J. H. Graddy", "T. Hawkins", "J. Qiu"]
+  status: "In preparation"
+  stage: farms
+  summary: "We classify 31,784 county and municipal ordinance text units with zero-shot transformer models and BERTopic to map how local rules govern urban agriculture in Florida."
