@@ -21,7 +21,10 @@
     current = stage;
     var shown = 0;
     stops.forEach(function (b) {
-      b.setAttribute('aria-pressed', String(b.dataset.stage === stage));
+      var on = b.dataset.stage === stage;
+      b.setAttribute('aria-pressed', String(on));
+      var tile = b.closest('.tile');
+      if (tile) tile.classList.toggle('is-on', on);
     });
     wrap.classList.toggle('is-filtered', stage !== null);
     papers.forEach(function (p) {
@@ -45,6 +48,10 @@
     b.addEventListener('click', function () {
       apply(current === b.dataset.stage ? null : b.dataset.stage);
     });
+    // The stage's figure sits outside its button; a click on it works the same way.
+    var tile = b.closest('.tile');
+    var fig = tile ? tile.querySelector('.tile-figure') : null;
+    if (fig) fig.addEventListener('click', function () { b.click(); });
   });
 
   reset.addEventListener('click', function () {

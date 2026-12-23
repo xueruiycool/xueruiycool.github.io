@@ -1,14 +1,23 @@
 # The four stops on the food path used to group papers on the home page.
 # Each paper (in _publications/ and _data/working_papers.yml) names one stage id.
+# image: a figure from the papers at that stage, 800 x 533 px (3:2), in /images/research/
 - id: farms
   name: Farms
   focus: Urban production data, local ordinances, and farmer adoption
+  image: /images/research/stage-farms.webp
+  alt: "Vegetable fields from a California crop map, outlined over an aerial photograph next to ZIP code area boundaries. From the working paper on urban vegetable production in U.S. agricultural data."
 - id: markets
   name: Markets
   focus: Outbreak information and consumer demand
+  image: /images/research/stage-markets.webp
+  alt: "Map of Google search interest in Cyclospora by media market during the 2020 outbreak, highest in the upper Midwest. From the Risk Analysis paper on bagged salads."
 - id: kitchens
   name: Kitchens
   focus: Household food acquisition, use, and waste
+  image: /images/research/stage-kitchens.webp
+  alt: "Diagram of household food stages from shopping to disposal, linked to nine reasons for discarding food, with the share of kitchen-diary days on which each reason was recorded. Adapted from the graphical abstract of the kitchen-diary working paper."
 - id: health
   name: Health
   focus: Foodborne illness sources and costs
+  image: /images/research/stage-health.webp
+  alt: "Chart of the yearly cost of U.S. leafy-green foodborne illnesses by type, with 90% confidence intervals: lettuce accounts for $3.2 billion of $5.3 billion. From the Journal of Food Protection paper (model M2)."

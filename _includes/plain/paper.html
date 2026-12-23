@@ -4,12 +4,11 @@
 {%- assign nws = site.data.research_use.news | where: "paper", p.anchor -%}
 <article class="paper" id="{{ p.anchor }}" data-stage="{{ p.stage }}" style="--stage: var(--{{ p.stage }})">
   <h4 class="paper-title">{% if p.paperurl %}<a href="{{ p.paperurl }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h4>
-  <p class="paper-authors">{% include plain/authors.html list=p.authors %}</p>
+  {% if include.kind == "pub" %}<p class="paper-authors">{% include plain/authors.html list=p.authors %}</p>{% endif %}
   <p class="paper-meta">
     {% if include.kind == "pub" %}<span class="venue"><em>{{ p.venue }}</em>, {{ p.date | date: "%Y" }}</span>{% else %}<span class="venue">{{ p.status }}{% if p.journal %}, <em>{{ p.journal }}</em>{% endif %}</span>{% endif %}
-    <span class="stage-tag"><span class="mark" aria-hidden="true"></span>{{ stage.name }}</span>
+    <span class="stage-tag">{{ stage.name }}</span>
   </p>
-  {% if p.summary %}<p class="paper-summary">{{ p.summary }}</p>{% endif %}
   {% if p.honors %}<p class="paper-note">{{ p.honors }}</p>{% endif %}
   {% if pol.size > 0 or nws.size > 0 %}
   <dl class="paper-use">
@@ -18,5 +17,16 @@
     {% if nws.size > 0 %}<dt>In the news</dt>
     <dd>{% for u in nws %}<a href="{{ u.url }}">{{ u.source }}</a> ({{ u.year }}){% unless forloop.last %}; {% endunless %}{% endfor %}</dd>{% endif %}
   </dl>
+  {% endif %}
+  {% if p.abstract %}
+  <details class="paper-more">
+    <summary>Abstract</summary>
+    <div class="paper-abstract">{{ p.abstract | markdownify }}</div>
+  </details>
+  {% elsif p.summary %}
+  <details class="paper-more">
+    <summary>Summary</summary>
+    <div class="paper-abstract"><p>{{ p.summary }}</p></div>
+  </details>
   {% endif %}
 </article>
