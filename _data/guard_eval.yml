@@ -1,0 +1,67 @@
+# GUARD pilot evaluation, fall 2026, from the team's evaluation deck (GUARD_evaluation_deck.pptx).
+# Values are strings so they print with two decimals, as in the deck.
+outcomes:  # paired pre and post means, 1 to 5 scale, the 8 pilot participants who completed all 13 modules
+  - area: Knowledge
+    items: 13
+    pre: "2.47"
+    post: "3.56"
+    change: "+1.09 (0.31)*"
+    improved: "7 of 8"
+  - area: Confidence
+    items: 11
+    pre: "2.30"
+    post: "3.89"
+    change: "+1.59 (0.41)**"
+    improved: "7 of 8"
+  - area: Attitudes
+    items: 5
+    pre: "4.73"
+    post: "4.93"
+    change: "+0.20 (0.13)"
+    improved: "3 of 8"
+  - area: Intentions
+    items: 7
+    pre: "4.62"
+    post: "4.88"
+    change: "+0.25 (0.13)"
+    improved: "5 of 8"
+modules:  # mean usefulness, 1 = not at all, 5 = extremely; sorted by the non-finisher rating, highest first
+  - name: "Farm Exemptions and Taxes"
+    completed: "4.88"
+    did_not_finish: "4.50"
+  - name: "Business Planning"
+    completed: "4.75"
+    did_not_finish: "4.43"
+  - name: "Value-Added Products"
+    completed: "4.88"
+    did_not_finish: "4.40"
+  - name: "Florida Greenbelt Law"
+    completed: "5.00"
+    did_not_finish: "4.33"
+  - name: "Right to Farm Act"
+    completed: "4.88"
+    did_not_finish: "4.33"
+  - name: "Zoning for Urban Agriculture"
+    completed: "4.88"
+    did_not_finish: "4.33"
+  - name: "Florida Business Structures"
+    completed: "4.75"
+    did_not_finish: "4.29"
+  - name: "Market Channels"
+    completed: "4.88"
+    did_not_finish: "4.20"
+  - name: "Florida Urban Agriculture Regulations"
+    completed: "4.75"
+    did_not_finish: "4.17"
+  - name: "Agritourism in Florida"
+    completed: "4.88"
+    did_not_finish: "4.00"
+  - name: "Farmland Leasing Basics"
+    completed: "4.50"
+    did_not_finish: "3.83"
+  - name: "Florida Employment Law Basics"
+    completed: "4.50"
+    did_not_finish: "3.60"
+  - name: "Florida Farm Insurance"
+    completed: "4.88"
+    did_not_finish: "3.33"
