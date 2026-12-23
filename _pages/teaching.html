@@ -1,0 +1,95 @@
+---
+layout: plain
+title: "Teaching & Extension"
+permalink: /teaching/
+prose: true
+---
+<h2>Teaching approach</h2>
+
+<p>My teaching begins with what students already know. While tutoring graduate students in Quantitative Methods and Evaluation, I learned to connect statistical terminology with familiar ideas and examples. I make those connections explicit so that students from different disciplines can build on their existing knowledge.</p>
+
+<p>In quantitative courses, students often encounter methods before understanding the problems those methods address. I reverse that order. Students first examine why sampling is necessary, where uncertainty enters a conclusion, what causal inference requires, and which assumptions support an analysis. Methods then become solutions to defined problems rather than formulas to memorize.</p>
+
+<h2>Extension and program evaluation</h2>
+
+<h3>Growing Urban Agriculture Resilience and Development (GUARD)</h3>
+
+<p>As part of a four-person instructional team at UF/IFAS, I co-developed <a href="https://ifas-community-food-systems.catalog.instructure.com/courses/guard-urban-agriculture-education">GUARD Urban Agriculture Education</a>, an online course on agricultural law and policy funded by USDA SARE. The course includes 13 accessible Canvas modules with transcripts, quizzes, and evaluation tools.</p>
+
+<p>We piloted the course with Florida farmers in fall 2026. Twenty-seven participants from 21 Florida counties completed the pre-course evaluation. Fifteen of them operate a farm, and 11 of those 15 have farmed for two years or less. Of the 22 who enrolled in Canvas, 17 started the course and 8 completed all 13 modules. Fourteen of the 17 who started gave post-course feedback (82%).</p>
+
+{%- assign ev = site.data.guard_eval %}
+<figure class="data-table">
+  <div class="table-scroll">
+    <table>
+      <caption>Pre- and post-course scores of the 8 completers</caption>
+      <thead>
+        <tr><th scope="col">Area</th><th scope="col" class="num">Pre</th><th scope="col" class="num">Post</th><th scope="col" class="num">Change (SE)</th><th scope="col" class="num">Improved</th></tr>
+      </thead>
+      <tbody>
+        {%- for r in ev.outcomes %}
+        <tr><th scope="row">{{ r.area }} <span class="sub">({{ r.items }}&nbsp;items)</span></th><td class="num">{{ r.pre }}</td><td class="num">{{ r.post }}</td><td class="num">{{ r.change }}</td><td class="num">{{ r.improved | replace: " ", "&nbsp;" }}</td></tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+  <figcaption class="table-note">Mean scores on a 1 to 5 scale from the pre- and post-course evaluations of the 8 pilot participants who completed all 13 modules. Change is post minus pre, computed before rounding, with its standard error in parentheses; * p &lt; 0.05, ** p &lt; 0.01 (paired t-tests). Improved counts completers whose score rose. Attitudes and intentions began near the top of the scale.</figcaption>
+</figure>
+
+<p>All 8 completers said they intend to use what they learned, and all 7 who answered said they would recommend the course.</p>
+
+<figure class="data-table compact">
+  <div class="table-scroll">
+    <table>
+      <caption>How useful was each module?</caption>
+      <thead>
+        <tr><th scope="col">Module</th><th scope="col" class="num">Completed <span class="sub">(n = 8)</span></th><th scope="col" class="num">Did not finish <span class="sub">(n = 5–7)</span></th></tr>
+      </thead>
+      <tbody>
+        {%- for m in ev.modules %}
+        <tr><th scope="row">{{ m.name }}</th><td class="num">{{ m.completed }}</td><td class="num">{{ m.did_not_finish }}</td></tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+  <figcaption class="table-note">Mean usefulness, 1 = not at all, 5 = extremely, sorted by the rating from participants who did not finish. They rated only the modules they completed, so each module has 5 to 7 of their ratings; this group includes one paid course reviewer.</figcaption>
+</figure>
+
+<h3>Community nutrition and gardening programs</h3>
+
+<p>I lead pilot data analysis for <strong>Healthy Harvest</strong>, working with community food systems researchers and county Extension agents on dietary outcome measures and program evaluation. I also analyzed <strong>Plant-to-Plate</strong> follow-up surveys on diet, food production and purchasing, and irrigation water use. This work supports the evaluation of community nutrition and gardening programs.</p>
+
+<h2>Teaching credentials</h2>
+
+<ul class="credentials">
+  {%- for c in site.data.credentials %}
+  <li class="credential{% if c.badge != "" %} has-badge{% endif %}">
+    {%- if c.badge != "" %}
+    {%- if c.url != "" %}<a class="badge" href="{{ c.url }}"><img src="{{ c.badge | relative_url }}" alt="{{ c.name }} badge" width="96" height="96"></a>{% else %}<img class="badge" src="{{ c.badge | relative_url }}" alt="{{ c.name }} badge" width="96" height="96">{% endif %}
+    {%- endif %}
+    <div>
+      <p class="credential-name">{% if c.url != "" %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</p>
+      <p class="credential-meta">{{ c.issuer }}, {{ c.year }}</p>
+    </div>
+  </li>
+  {%- endfor %}
+</ul>
+
+<p>Both come from UF's Preparing Future Faculty program, a semester on evidence-based teaching, mentoring, and faculty roles at research universities and primarily undergraduate institutions, which I completed in fall 2026.</p>
+
+<h2>Teaching experience</h2>
+
+<p><strong>University of Michigan</strong></p>
+<ul>
+  <li>Graduate Tutor, PUBPOL 639: Quantitative Methods and Evaluation (2021). Led online review and homework-help sessions using small breakout groups.</li>
+  <li>Grader, MATH 417: Matrix Algebra (2021)</li>
+  <li>Teaching Assistant, STRATEGY 503: Global Business and Strategy (2020)</li>
+</ul>
+
+<p><strong>University of Minnesota Morris</strong></p>
+<ul>
+  <li>Teaching Assistant, ECON 3501: Introduction to Econometrics (2019)</li>
+  <li>Peer-Assisted Learning Facilitator, ECON 1111: Principles of Microeconomics (2019)</li>
+  <li>Teaching Assistant, ECON 3201: Intermediate Microeconomics (2018)</li>
+  <li>Teaching Assistant, ECON 1112: Principles of Macroeconomics (2018)</li>
+</ul>

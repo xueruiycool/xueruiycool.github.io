@@ -611,6 +611,96 @@ html:not(.js) .stop { cursor: default; }
 .prose li::marker { color: var(--muted); }
 .prose strong { font-weight: 600; }
 
+/* Evaluation tables (Teaching & Extension) */
+
+.data-table {
+  margin: 1.75rem 0 1.5rem;
+  max-width: 40rem;
+}
+.data-table.compact { max-width: 34rem; }
+.table-scroll { overflow-x: auto; }
+.data-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+.data-table caption {
+  caption-side: top;
+  padding: 0 0 0.55rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.data-table th,
+.data-table td {
+  padding: 0.45rem 0.75rem;
+  text-align: left;
+  vertical-align: baseline;
+}
+.data-table th:first-child,
+.data-table td:first-child { padding-left: 0; }
+.data-table th:last-child,
+.data-table td:last-child { padding-right: 0; }
+.data-table thead th {
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+  vertical-align: bottom;
+}
+.data-table tbody th { font-weight: 400; }
+.data-table tbody th,
+.data-table tbody td { border-bottom: 1px solid var(--rule); }
+.data-table tbody tr:last-child th,
+.data-table tbody tr:last-child td { border-bottom: 2px solid var(--ink); }
+.data-table .num { text-align: right; white-space: nowrap; }
+.data-table .sub { color: var(--muted); font-weight: 400; }
+.table-note {
+  margin: 0.55rem 0 0;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* Teaching credentials, with badges where provided */
+
+.prose ul.credentials {
+  list-style: none;
+  margin: 1rem 0 1.25rem;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+.credential { display: block; margin: 0; }
+.credential.has-badge {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 0 1rem;
+  align-items: center;
+}
+.credential .badge,
+.credential .badge img {
+  display: block;
+  width: 4.5rem;
+  height: 4.5rem;
+  object-fit: contain;
+}
+.prose .credential p { margin: 0; }
+.credential-name {
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.credential-meta {
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
 /* CV page entries */
 
 .cv-download {
@@ -675,6 +765,12 @@ html:not(.js) .stop { cursor: default; }
   .stop .focus { font-size: 0.8rem; }
 
   .use-list { grid-template-columns: minmax(0, 1fr); }
+
+  .data-table table { font-size: 0.82rem; }
+  .data-table th,
+  .data-table td { padding: 0.4rem 0.45rem; }
+  .data-table .num { white-space: normal; }
+  .data-table thead .sub { display: block; }
 
   .cv-entry { flex-direction: column; }
 }
