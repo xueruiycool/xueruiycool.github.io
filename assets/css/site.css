@@ -371,12 +371,14 @@ html:not(.js) .stop { cursor: default; }
   align-items: baseline;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
-  margin: 1.5rem 0 0;
+  margin: 0;
   font-family: var(--sans);
   font-size: 0.875rem;
   color: var(--muted);
 }
 .js .path-status { display: flex; }
+/* The status line has text only while a stage is chosen */
+.is-filtered .path-status { margin-top: 1.5rem; }
 
 .reset {
   appearance: none;
