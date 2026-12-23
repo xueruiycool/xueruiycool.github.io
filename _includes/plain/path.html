@@ -4,9 +4,11 @@
     {%- assign n1 = site.publications | where: "stage", s.id | size -%}
     {%- assign n2 = site.data.working_papers | where: "stage", s.id | size -%}
     {%- assign n = n1 | plus: n2 -%}
-    <li style="--stage: var(--{{ s.id }})">
+    <li class="tile" data-tile="{{ s.id }}">
+      <figure class="tile-figure">
+        <img src="{{ s.image | relative_url }}" alt="{{ s.alt | escape }}" width="800" height="533" loading="lazy" decoding="async">
+      </figure>
       <button type="button" class="stop" data-stage="{{ s.id }}" aria-pressed="false">
-        <span class="mark" aria-hidden="true"></span>
         <span class="name">{{ s.name }}</span>
         <span class="count">{{ n }} papers</span>
         <span class="focus">{{ s.focus }}</span>
