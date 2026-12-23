@@ -665,39 +665,50 @@ html:not(.js) .stop { cursor: default; }
   color: var(--muted);
 }
 
-/* Teaching credentials, with badges where provided */
+/* Teaching credentials: badge, name, year; rows without a badge keep the name aligned */
 
+.prose .credential-issuer {
+  margin: 0 0 0.6rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
 .prose ul.credentials {
   list-style: none;
-  margin: 1rem 0 1.25rem;
+  margin: 0 0 0.9rem;
   padding: 0;
-  display: grid;
-  gap: 1rem;
+  max-width: 40rem;
 }
-.credential { display: block; margin: 0; }
-.credential.has-badge {
+.prose .credential {
   display: grid;
-  grid-template-columns: 4.5rem minmax(0, 1fr);
-  gap: 0 1rem;
+  grid-template-columns: 4.5rem minmax(0, 1fr) auto;
   align-items: center;
+  gap: 0 1rem;
+  margin: 0;
+  padding: 0.35rem 0;
 }
-.credential .badge,
+.credential .badge { display: block; width: 4.5rem; }
+.credential .badge a,
+.credential .badge img { display: block; }
 .credential .badge img {
-  display: block;
   width: 4.5rem;
-  height: 4.5rem;
-  object-fit: contain;
+  height: auto;
 }
-.prose .credential p { margin: 0; }
 .credential-name {
   font-family: var(--sans);
   font-size: 1rem;
   font-weight: 600;
   line-height: 1.4;
 }
-.credential-meta {
+.credential-year {
   font-family: var(--sans);
-  font-size: 0.875rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--muted);
+}
+.prose .credential-note {
+  font-family: var(--sans);
+  font-size: 0.9rem;
   color: var(--muted);
 }
 

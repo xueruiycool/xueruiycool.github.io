@@ -61,21 +61,18 @@ prose: true
 
 <h2>Teaching credentials</h2>
 
+{%- assign cr = site.data.credentials %}
+<p class="credential-issuer">{{ cr.issuer }}</p>
 <ul class="credentials">
-  {%- for c in site.data.credentials %}
-  <li class="credential{% if c.badge != "" %} has-badge{% endif %}">
-    {%- if c.badge != "" %}
-    {%- if c.url != "" %}<a class="badge" href="{{ c.url }}"><img src="{{ c.badge | relative_url }}" alt="{{ c.name }} badge" width="96" height="96"></a>{% else %}<img class="badge" src="{{ c.badge | relative_url }}" alt="{{ c.name }} badge" width="96" height="96">{% endif %}
-    {%- endif %}
-    <div>
-      <p class="credential-name">{% if c.url != "" %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</p>
-      <p class="credential-meta">{{ c.issuer }}, {{ c.year }}</p>
-    </div>
+  {%- for c in cr.items %}
+  <li class="credential">
+    <span class="badge">{% if c.badge != "" %}<a href="{{ c.url }}" tabindex="-1" aria-hidden="true"><img src="{{ c.badge | relative_url }}" alt="" width="232" height="192"></a>{% endif %}</span>
+    <a class="credential-name" href="{{ c.url }}">{{ c.name }}</a>
+    <span class="credential-year">{{ c.year }}</span>
   </li>
   {%- endfor %}
 </ul>
-
-<p>Both come from UF's Preparing Future Faculty program, a semester on evidence-based teaching, mentoring, and faculty roles at research universities and primarily undergraduate institutions, which I completed in fall 2026.</p>
+<p class="credential-note">{{ cr.note }}</p>
 
 <h2>Teaching experience</h2>
 
