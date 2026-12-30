@@ -1,0 +1,20 @@
+<header class="side">
+  <img class="photo" src="{{ '/images/profile.jpeg' | relative_url }}" alt="Portrait of Xuerui Yang" width="496" height="638">
+  <div class="side-id">
+    {% if page.url == "/" %}<h1 class="side-name">Xuerui (ShueRay) Yang</h1>{% else %}<p class="side-name"><a href="{{ '/' | relative_url }}">Xuerui (ShueRay) Yang</a></p>{% endif %}
+    <p class="role">Postdoctoral Associate, Community Food Systems<br>University of Florida/IFAS</p>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+    <ul>
+      {% for link in site.data.navigation.main %}
+      <li><a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <ul class="links">
+    <li>yang.x1 (at) ufl.edu</li>
+    <li><a href="{{ '/files/cv.pdf' | relative_url }}">CV (PDF)</a></li>
+    <li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>
+    <li><a href="{{ site.author.orcid }}">ORCID</a></li>
+  </ul>
+</header>

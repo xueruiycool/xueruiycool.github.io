@@ -1,6 +1,6 @@
 # The four stops on the food path used to group papers on the home page.
 # Each paper (in _publications/ and _data/working_papers.yml) names one stage id.
-# image: a figure from the papers at that stage, 800 x 533 px (3:2), in /images/research/
+# image: a figure from the papers at that stage, 3:2, at least 800 x 533 px, in /images/research/
 - id: farms
   name: Farms
   focus: Urban production data, local ordinances, and farmer adoption
