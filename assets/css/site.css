@@ -170,13 +170,12 @@ a:hover { text-decoration-thickness: 2px; }
   line-height: 1.15;
   letter-spacing: -0.022em;
 }
-.lede { margin: 0.35rem 0 0; }
 
 /* The four topics: one figure each; choosing a topic filters the papers */
 
 .path {
   list-style: none;
-  margin: 1.5rem 0 0;
+  margin: 1.1rem 0 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
