@@ -25,12 +25,12 @@ redirect_from:
   {% include plain/path.html %}
 
   <div class="group" data-paper-group>
-    <h3 class="group-title">Publications <span class="n" data-count>{{ pubs.size }}</span></h3>
+    <h3 class="group-title">Publications</h3>
     {% for p in pubs %}{% include plain/paper.html p=p kind="pub" %}{% endfor %}
   </div>
 
   <div class="group" data-paper-group>
-    <h3 class="group-title">Working papers <span class="n" data-count>{{ site.data.working_papers.size }}</span></h3>
+    <h3 class="group-title">Working papers</h3>
     {% for p in site.data.working_papers %}{% include plain/paper.html p=p kind="wp" %}{% endfor %}
   </div>
 </section>
@@ -41,17 +41,12 @@ redirect_from:
   {% assign blocks = "policy,news" | split: "," %}
   {% for b in blocks %}
   <div class="use-block">
-    <h3 class="group-title">{% if b == "policy" %}Policy documents{% else %}News coverage{% endif %}</h3>
+    <h3>{% if b == "policy" %}Policy documents{% else %}News coverage{% endif %}</h3>
     <ul class="use-list">
       {% for u in site.data.research_use[b] %}
       {%- assign pp = site.publications | where: "anchor", u.paper | first -%}
       <li>
-        <p class="use-source">{{ u.source }}</p>
-        <div class="use-what">
-          <p class="use-title"><a href="{{ u.url }}">{{ u.title }}</a></p>
-          <p class="use-paper">{{ u.how }} <a href="#{{ u.paper }}">{{ pp.short }}</a></p>
-        </div>
-        <p class="use-year">{{ u.year }}</p>
+        {{ u.source }}, {{ u.year }}. <a href="{{ u.url }}">{{ u.title }}</a>. {{ u.how }} <a href="#{{ u.paper }}">{{ pp.short }}</a>.
       </li>
       {% endfor %}
     </ul>

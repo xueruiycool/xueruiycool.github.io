@@ -1,3 +1,13 @@
+// Abstract and summary toggles: closed until the reader opens one.
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.toggle'), function (b) {
+    b.addEventListener('click', function () {
+      b.setAttribute('aria-expanded', String(b.getAttribute('aria-expanded') !== 'true'));
+      document.getElementById(b.getAttribute('aria-controls')).classList.toggle('is-open');
+    });
+  });
+})();
+
 // Food path filter on the home page: choosing a stage shows only that stage's papers.
 (function () {
   var wrap = document.querySelector('[data-path]');
