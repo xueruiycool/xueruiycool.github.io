@@ -2,8 +2,8 @@
 {%- assign stage = site.data.stages | where: "id", p.stage | first -%}
 {%- assign pol = site.data.research_use.policy | where: "paper", p.anchor -%}
 {%- assign nws = site.data.research_use.news | where: "paper", p.anchor -%}
-<article class="paper" id="{{ p.anchor }}" data-stage="{{ p.stage }}" style="--stage: var(--{{ p.stage }})">
-  <span class="sticker">{{ stage.name }}</span>
+<article class="paper" id="{{ p.anchor }}" data-stage="{{ p.stage }}">
+  <p class="paper-topic">{{ stage.name }}</p>
   <div class="paper-body">
   <h4 class="paper-title">{% if p.paperurl %}<a href="{{ p.paperurl }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h4>
   {% if include.kind == "pub" %}<p class="paper-authors">{% include plain/authors.html list=p.authors %}</p>{% endif %}

@@ -1,5 +1,5 @@
 /* Site styles for xueruiycool.github.io
-   White page, black text. The only colors mark the four research topics.
+   White page, black text, no accent colors.
    Type: Libre Franklin, self-hosted under the SIL Open Font License (see assets/fonts/). */
 
 @font-face {
@@ -21,12 +21,6 @@
   --paper: #ffffff;
   --ink: #000000;
   --rule: #cfcfcf;
-
-  /* The four research topics */
-  --farms: #8ecb57;
-  --markets: #ffc933;
-  --kitchens: #ff8f78;
-  --health: #7cc3f2;
 
   --sans: "Libre Franklin", "Franklin Gothic", "Helvetica Neue", Arial, sans-serif;
   color-scheme: only light;
@@ -178,47 +172,6 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .lede { margin: 0.35rem 0 0; }
 
-/* Topic sticker: the small oval label, pull tab included, that fruit and vegetables carry.
-   It marks each topic's figure and every paper on that topic. */
-
-.sticker {
-  position: relative;
-  z-index: 0;
-  display: inline-grid;
-  place-items: center;
-  flex: none;
-  width: 5.9rem;
-  height: 2.35rem;
-  border-radius: 50%;
-  background: var(--stage);
-  color: var(--ink);
-  font-size: 0.8125rem;
-  font-weight: 750;
-  line-height: 1;
-  letter-spacing: -0.005em;
-  -webkit-print-color-adjust: exact;
-  print-color-adjust: exact;
-}
-.sticker::before {
-  content: "";
-  position: absolute;
-  inset: 3px;
-  border: 1px solid var(--ink);
-  border-radius: 50%;
-}
-.sticker::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  top: 50%;
-  right: -0.32rem;
-  width: 0.8rem;
-  height: 0.8rem;
-  margin-top: -0.4rem;
-  border-radius: 0.2rem;
-  background: var(--stage);
-}
-
 /* The four topics: one figure each; choosing a topic filters the papers */
 
 .path {
@@ -247,14 +200,10 @@ a:hover { text-decoration-thickness: 2px; }
 
 .stop {
   appearance: none;
-  position: relative;
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  gap: 0 1.1rem;
-  align-items: start;
+  display: block;
   width: 100%;
   margin: 0;
-  padding: 0;
+  padding: 0.6rem 0 0;
   border: 0;
   background: none;
   color: inherit;
@@ -264,33 +213,33 @@ a:hover { text-decoration-thickness: 2px; }
 }
 html:not(.js) .stop { cursor: default; }
 
-/* The sticker sits across the figure's lower left corner */
-.stop .sticker {
-  grid-row: 1 / span 2;
-  width: 7.6rem;
-  height: 3rem;
-  margin: -1.1rem 0 0 -0.8rem;
-  font-size: 1.0625rem;
+.stop .name {
+  font-size: 1.125rem;
   font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
 }
 .stop .count {
-  margin-top: 0.5rem;
+  margin-left: 0.4rem;
   font-size: 0.9375rem;
-  font-weight: 700;
-  line-height: 1.4;
 }
 .stop .focus {
+  display: block;
   font-size: 0.9375rem;
   line-height: 1.4;
 }
 
-.js .tile:hover .count { text-decoration: underline; text-underline-offset: 0.2em; }
+.js .tile:hover .name,
+.tile.is-on .name {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
 .tile.is-on .tile-figure { box-shadow: 0 0 0 3px var(--ink); }
 .is-filtered .tile:not(.is-on) .tile-figure img {
   filter: grayscale(1);
   opacity: 0.4;
 }
-.is-filtered .tile:not(.is-on) .sticker { --stage: #ffffff; box-shadow: 0 0 0 1px var(--rule); }
 
 /* Keyboard focus rings the whole tile, figure included */
 @supports selector(:has(*)) {
@@ -345,8 +294,8 @@ html:not(.js) .stop { cursor: default; }
 
 .paper {
   display: grid;
-  grid-template-columns: 5.9rem minmax(0, 1fr);
-  gap: 0 1.6rem;
+  grid-template-columns: 4.75rem minmax(0, 1fr);
+  gap: 0 1.25rem;
   padding: 1.15rem 0 1.05rem;
   border-top: 1px solid var(--rule);
   scroll-margin-top: 1rem;
@@ -355,6 +304,12 @@ html:not(.js) .stop { cursor: default; }
 .paper[hidden] { display: none; }
 /* A paper reached from a link elsewhere on the page */
 .paper:target { border-top: 3px solid var(--ink); }
+
+.paper-topic {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.5625;
+}
 
 .paper-title {
   margin: 0 0 0.3rem;
@@ -632,15 +587,12 @@ html:not(.js) .stop { cursor: default; }
   .role { font-size: 0.875rem; }
   .section { margin-top: 2.5rem; }
   .path { gap: 1.5rem 1rem; }
-  .stop { display: block; }
-  .stop .sticker { width: 6.4rem; height: 2.5rem; margin: 0.5rem 0 0; font-size: 0.9375rem; }
-  .stop .count { display: block; margin-top: 0.4rem; }
+  .stop .count { display: block; margin: 0; }
   .stop .count,
   .stop .focus { font-size: 0.875rem; }
-  .stop .focus { display: block; }
 
   .paper { display: block; }
-  .paper .sticker { margin-bottom: 0.6rem; }
+  .paper-topic { margin-bottom: 0.15rem; }
 
   .use-list li { grid-template-columns: minmax(0, 1fr) max-content; }
   .use-what { grid-column: 1 / -1; grid-row: 2; margin-top: 0.15rem; }
